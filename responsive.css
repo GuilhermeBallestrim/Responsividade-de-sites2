@@ -1,0 +1,214 @@
+/* ========================================
+   TABLET — até 587px
+   ======================================== */
+
+@media (max-width: 587px) {
+
+    /* --- App wrapper --- */
+    .app {
+        flex-direction: column;
+        width: 100%;
+        min-height: 100vh;
+        position: relative;
+    }
+
+    /* --- Sidebar some --- */
+    .aside-sidebar {
+        display: none;
+    }
+
+    /* --- Main content ocupa tudo --- */
+    .main-content {
+        width: 100%;
+        min-height: 100vh;
+        padding-bottom: 64px;
+        /* espaço da bottom nav */
+    }
+
+    /* --- Header --- */
+    .header {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        padding: 0 32px;
+        height: 58px;
+        z-index: 10;
+    }
+
+    .search-bar {
+        max-width: 344px;
+    }
+
+    /* user-info (nome + instituição) some, só avatar fica */
+    .user-info {
+        display: none;
+    }
+
+    /* --- Page content --- */
+    .page-content {
+        position: absolute;
+        top: 58px;
+        left: 0;
+        right: 0;
+        padding: 16px 16px 96px;
+        gap: 32px;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    /* --- Hero header empilha --- */
+    .hero-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+    /* botão primário some — substituído pelo FAB */
+    .btn-primary {
+        display: none;
+    }
+
+    /* --- Stats empilham verticalmente --- */
+    .stats-grid {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .stat-card {
+        width: 100%;
+        flex: none;
+    }
+
+    /* --- Tabela com scroll horizontal --- */
+    .table-section {
+        overflow-x: auto;
+    }
+
+    .data-table {
+        min-width: 520px;
+    }
+
+    /* --- Table header empilha --- */
+    .table-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        padding: 16px;
+    }
+
+    .table-header-left {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    /* --- FAB tablet --- */
+    .btn-fab {
+        display: flex;
+        width: 85px;
+        height: 56px;
+        right: 6px;
+        bottom: 65px;
+        border-radius: 9999px;
+    }
+
+    /* --- Bottom nav aparece --- */
+    .bottom-nav {
+        display: flex;
+    }
+}
+
+/* ========================================
+   MOBILE — até 389px
+   ======================================== */
+
+@media (max-width: 389px) {
+
+    /* --- Header --- */
+    .header {
+        padding: 0 16px;
+        gap: 8px;
+    }
+
+    .search-bar {
+        max-width: 146px;
+    }
+
+    /* --- FAB mobile --- */
+    .btn-fab {
+        width: 56px;
+        height: 56px;
+        right: 24px;
+        bottom: 80px;
+    }
+
+    /* --- Tabela: esconde colunas secundárias --- */
+    .data-table th.col-quantidade,
+    .data-table td:nth-child(3),
+    .data-table th.col-departamento,
+    .data-table td:nth-child(2) {
+        display: none;
+    }
+}
+
+/* ========================================
+   BOTTOM NAV — HTML necessário no index.html
+   ======================================== */
+
+.bottom-nav {
+    display: none;
+    /* escondida no desktop */
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 12px 28.83px;
+    gap: 57.7px;
+
+    position: fixed;
+    height: 64px;
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    background: #FFFFFF;
+    border-top: 1px solid #E2E8F0;
+    box-sizing: border-box;
+    z-index: 100;
+}
+
+.bottom-nav-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.bottom-nav-link .nav-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bottom-nav-link .nav-icon img {
+    width: 18px;
+    height: 18px;
+    display: block;
+}
+
+.bottom-nav-link span {
+    font-size: 10px;
+    font-weight: 500;
+    line-height: 15px;
+    color: #64748B;
+}
+
+.bottom-nav-link.active span {
+    color: #E30613;
+}
+
+.bottom-nav-link.active .nav-icon img {
+    filter: invert(13%) sepia(95%) saturate(5500%) hue-rotate(352deg) brightness(95%);
+}

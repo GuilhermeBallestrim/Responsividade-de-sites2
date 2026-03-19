@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <title>Inventário</title>
+</head>
+
+<body>
+
+    <div class="app">
+
+        <aside class="aside-sidebar">
+            <div class="sidebar-logo">
+                <div class="logo-icon">
+                    <img src="assets/icons/logo.png" alt="">
+                </div>
+                <span class="logo-text">Inventário</span>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-link active">
+                    <div class="nav-icon">
+                        <img src="assets/icons/nav-home.png" alt="">
+                    </div>
+                    <span>Início</span>
+                </a>
+                <a href="#" class="nav-link">
+                    <div class="nav-icon">
+                        <img src="assets/icons/nav-ativos.png" alt="">
+                    </div>
+                    <span>Ativos</span>
+                </a>
+                <a href="#" class="nav-link">
+                    <div class="nav-icon">
+                        <img src="assets/icons/nav-relatorios.png" alt="">
+                    </div>
+                    <span>Relatórios</span>
+                </a>
+                <a href="#" class="nav-link">
+                    <div class="nav-icon">
+                        <img src="assets/icons/nav-config.png" alt="">
+                    </div>
+                    <span>Configurações</span>
+                </a>
+            </nav>
+            <div class="sidebar-support">
+                <div class="support-box">
+                    <span class="support-label">Suporte</span>
+                    <a href="#" class="support-link">
+                        <div class="support-icon">
+                            <img src="assets/icons/help.png" alt="">
+                        </div>
+                        <span>Central de Ajuda</span>
+                    </a>
+                </div>
+            </div>
+        </aside>
+
+        <div class="main-content">
+
+            <header class="header">
+                <section class="itens-nav">
+                    <button aria-label="Abrir menu"></button>
+                </section>
+                <section class="search-bar">
+                    <input type="text" placeholder="Pesquisar inventário...">
+                    <div class="lupa">
+                        <img src="assets/icons/lupa.png" alt="">
+                    </div>
+                </section>
+                <section class="notif-and-user">
+                    <button aria-label="Notificações">
+                        <div>
+                            <img src="assets/icons/sininho.png" alt="">
+                        </div>
+                    </button>
+                    <div class="divisor"></div>
+                    <div class="user-block">
+                        <div class="user-info">
+                            <div>
+                                <p>Administrador</p>
+                            </div>
+                            <div>
+                                <p>Academia Santa Maria</p>
+                            </div>
+                        </div>
+                        <div class="user-avatar">
+                            <img src="assets/icons/UserProfile.jpg" alt="">
+                        </div>
+                    </div>
+                </section>
+            </header>
+
+            <div class="page-content">
+
+                <section class="hero-stats">
+                    <div class="hero-header">
+                        <div class="hero-heading">
+                            <h2>Visão Geral do Inventário</h2>
+                            <p>Acompanhe e gerencie os ativos físicos do campus
+                                em todos os departamentos.</p>
+                        </div>
+                        <button class="btn-primary">
+                            <img src="assets/icons/plus.png" alt="">
+                            <span>Adicionar Novo Ativo</span>
+                        </button>
+                    </div>
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-card-top">
+                                <div class="stat-icon stat-icon--slate">
+                                    <img src="assets/icons/stat-total.png" alt="">
+                                </div>
+                                <div class="stat-badge stat-badge--green">
+                                    <img src="assets/icons/arrow-up.png" alt="">
+                                    <span>+2.4%</span>
+                                </div>
+                            </div>
+                            <p class="stat-label">Total de Ativos</p>
+                            <h3 class="stat-value">1.284</h3>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-card-top">
+                                <div class="stat-icon stat-icon--blue">
+                                    <img src="assets/icons/stat-verified.png" alt="">
+                                </div>
+                                <div class="stat-badge stat-badge--gray">
+                                    <span>Sem alteração</span>
+                                </div>
+                            </div>
+                            <p class="stat-label">Verificados</p>
+                            <h3 class="stat-value">1.051</h3>
+                        </div>
+                        <div class="stat-card stat-card--alert">
+                            <div class="stat-card-top">
+                                <div class="stat-icon stat-icon--red">
+                                    <img src="assets/icons/stat-alert.png" alt="">
+                                </div>
+                                <div class="stat-badge stat-badge--red">
+                                    <img src="assets/icons/arrow-down.png" alt="">
+                                    <span>Atenção necessária</span>
+                                </div>
+                            </div>
+                            <p class="stat-label">Itens com Problema</p>
+                            <h3 class="stat-value">23</h3>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="table-section">
+                    <div class="table-header">
+                        <div class="table-header-left">
+                            <h4>Ativos Recentes</h4>
+                            <div class="table-tabs">
+                                <button class="tab tab--active">Todos</button>
+                                <button class="tab">Hardware</button>
+                                <button class="tab">Mobiliário</button>
+                            </div>
+                        </div>
+                        <div class="table-actions">
+                            <button class="btn-outline">
+                                <img src="assets/icons/filter.png" alt="">
+                                <span>Filtrar</span>
+                            </button>
+                            <button class="btn-outline">
+                                <img src="assets/icons/export.png" alt="">
+                                <span>Exportar</span>
+                            </button>
+                        </div>
+                    </div>
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th class="col-ativo">Ativo</th>
+                                <th class="col-departamento">Departamento</th>
+                                <th class="col-quantidade">Quantidade</th>
+                                <th class="col-status">Status</th>
+                                <th class="col-acoes">Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <div class="item-cell">
+                                        <div class="item-thumb">
+                                            <img src="assets/icons/item-default.png" alt="">
+                                        </div>
+                                        <div class="item-info">
+                                            <span class="item-name">Monitor Dell 27"</span>
+                                            <span class="item-sku">SKU-00234 · Eletrônico</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>Tecnologia da Informação</td>
+                                <td>48</td>
+                                <td>
+                                    <span class="status-pill status-pill--green">
+                                        Disponível
+                                    </span>
+                                </td>
+                                <td>
+                                    <button class="btn-more" aria-label="Mais opções">
+                                        <img src="assets/icons/more.png" alt="">
+                                    </button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <div class="table-footer">
+                        <span class="table-info">Exibindo 1–10 de 127 resultados</span>
+                        <div class="pagination">
+                            <button class="btn-page" disabled>Anterior</button>
+                            <button class="btn-page">Próxima</button>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+
+        <!-- FAB: visível apenas no mobile via responsive.css -->
+        <button class="btn-fab" aria-label="Adicionar novo ativo">
+            <img src="assets/icons/botao.png" alt="">
+        </button>
+
+        <!-- Bottom Nav: visível apenas no mobile/tablet -->
+        <nav class="bottom-nav">
+            <a href="#" class="bottom-nav-link active">
+                <div class="nav-icon">
+                    <img src="assets/icons/nav-home.png" alt="">
+                </div>
+                <span>Início</span>
+            </a>
+            <a href="#" class="bottom-nav-link">
+                <div class="nav-icon">
+                    <img src="assets/icons/nav-ativos.png" alt="">
+                </div>
+                <span>Ativos</span>
+            </a>
+            <a href="#" class="bottom-nav-link">
+                <div class="nav-icon">
+                    <img src="assets/icons/nav-relatorios.png" alt="">
+                </div>
+                <span>Relatórios</span>
+            </a>
+            <a href="#" class="bottom-nav-link">
+                <div class="nav-icon">
+                    <img src="assets/icons/nav-config.png" alt="">
+                </div>
+                <span>Config.</span>
+            </a>
+        </nav>
+
+        <!-- FAB: visível apenas no mobile/tablet -->
+        <button class="btn-fab" aria-label="Adicionar novo ativo">
+            <img src="assets/icons/botao.png" alt="">
+        </button>
+
+    </div><!-- fecha .app -->
+    </div>
+
+</body>
+
+</html>
